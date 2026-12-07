@@ -14,11 +14,17 @@ Irish Tech Connect is an independent technology initiative exploring cybersecuri
 
 ## Projects
 
+### [Cookie Reaper](https://github.com/irishtechconnect/Cookie.Reaper)
+
+A privacy-focused Chromium extension that rejects optional cookie consent and reaps blocking consent walls.
+
 ### [MX-RedFlux](https://github.com/irishtechconnect/MX-RedFlux)
+
 Linux desktop customisation and visual enhancements for MX Linux.
 
-### Cookie Reaper
-A privacy-focused browser extension for safer, automated cookie-consent handling.
+### [Irish Tech Connect](https://github.com/irishtechconnect/irishtechconnect)
+
+The central profile and project hub for Irish Tech Connect.
 
 ## Philosophy
 

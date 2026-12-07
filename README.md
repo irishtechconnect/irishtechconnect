@@ -1,4 +1,4 @@
-## # Irish Tech Connect
+## Irish Tech Connect
 
 **Privacy-first technology. Practical engineering. Open-source innovation.**
 

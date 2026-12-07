@@ -1,4 +1,30 @@
-## Hi there 👋
+## # Irish Tech Connect
+
+**Privacy-first technology. Practical engineering. Open-source innovation.**
+
+Irish Tech Connect is an independent technology initiative exploring cybersecurity, networking, Linux, web development, digital privacy and open-source software.
+
+## Focus Areas
+
+- **Cybersecurity & Networking** — practical learning, network fundamentals and security engineering.
+- **Privacy & Digital Sovereignty** — tools and approaches that support user autonomy.
+- **Linux & Open Source** — experimentation, customisation and community-driven software.
+- **Web Development** — building useful, accessible and privacy-conscious applications.
+- **AI & Emerging Technology** — exploring practical, responsible applications of modern AI.
+
+## Projects
+
+### [MX-RedFlux](https://github.com/irishtechconnect/MX-RedFlux)
+Linux desktop customisation and visual enhancements for MX Linux.
+
+### Cookie Reaper
+A privacy-focused browser extension for safer, automated cookie-consent handling.
+
+## Philosophy
+
+Technology should empower people, respect privacy and remain understandable, accessible and useful.
+
+**Built in Ireland. Open to the world.** 👋
 
 <!--
 **irishtechconnect/irishtechconnect** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

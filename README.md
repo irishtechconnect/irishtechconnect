@@ -14,6 +14,15 @@ Irish Tech Connect is an independent technology initiative exploring cybersecuri
 
 ## Projects
 
+### [Waffler.Click ☘️](https://github.com/irishtechconnect/waffler-click)
+
+**The AI that clicks with everyone.**
+
+A conversational AI web application built by Irish Tech Connect, featuring a responsive chat experience, server-side conversation persistence, guest access and a provider-backed inference gateway.
+
+- **Live application:** [waffler.click](https://waffler.click)
+- **Open-source code:** [irishtechconnect/waffler-click](https://github.com/irishtechconnect/waffler-click)
+
 ### [Cookie Reaper](https://github.com/irishtechconnect/Cookie.Reaper)
 
 A privacy-focused Chromium extension that rejects optional cookie consent and reaps blocking consent walls.
@@ -31,18 +40,3 @@ The central profile and project hub for Irish Tech Connect.
 Technology should empower people, respect privacy and remain understandable, accessible and useful.
 
 **Built in Ireland. Open to the world.** 👋
-
-<!--
-**irishtechconnect/irishtechconnect** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
